@@ -1,0 +1,9 @@
+<metadata title="canvas test" author="Astralsparv"></metadata>
+<style src="main.style"></style>
+
+<title class="title">A little canvas test</title>
+<title class="subtitle">Arrow keys!</title>
+
+<canvas width=128 height=128 id="canvas"></canvas>
+
+<script src="main.lua"></script>

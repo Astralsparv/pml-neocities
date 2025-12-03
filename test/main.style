@@ -1,0 +1,17 @@
+{
+background=6
+}
+
+title
+{
+align="left"
+}
+
+.title
+{
+underline=true
+}
+.subtitle
+{
+font=2
+}
